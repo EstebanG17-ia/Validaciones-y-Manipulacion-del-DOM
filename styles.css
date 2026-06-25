@@ -1,0 +1,144 @@
+/* ===== LOGIN ===== */
+
+#loginContainer{
+    min-height:100vh;
+    background:#f1f1f1;
+}
+
+#appContainer{
+    display:none;
+}
+
+/* ===== ESTRUCTURA GENERAL ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background-color:#f1f1f1;
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+}
+
+main{
+    flex:1;
+}
+
+/* ===== NAVBAR ===== */
+
+.custom-navbar{
+    padding:15px 0;
+    background-color:#001f5b;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.nav-link{
+    margin-left:15px;
+    color:white !important;
+}
+
+.nav-link:hover{
+    color:#ffcc00 !important;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    background:
+    linear-gradient(
+        rgba(0,32,91,.75),
+        rgba(165,0,52,.75)
+    ),
+    url("https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+    text-align:center;
+}
+
+.overlay{
+    padding:90px 20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.3rem;
+}
+
+.logo-barca{
+    width:120px;
+    margin-top:25px;
+}
+
+/* ===== CARDS ===== */
+
+.card{
+    overflow:hidden;
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-title{
+    color:#001f5b;
+    font-weight:bold;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    margin-top:40px;
+    padding:20px;
+    background:#001f5b;
+    border-top:5px solid #a50034;
+    color:white;
+    text-align:center;
+}
+
+footer p{
+    margin:0;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .logo-barca{
+        width:90px;
+    }
+}
